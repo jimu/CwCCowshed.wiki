@@ -32,13 +32,20 @@ Two possible game endings:
 * Particle effects when player trips or contacts animal or feeds animal
 
 ### Mechanics
-* Animals must be fed compatible ammo (bird = seed, horses = hay, pigs = meat)
-
+* Tripping closes the distance between running player and animals
+* Dash pickup
+* Ammo pickups
+* Fire food at birds/animals
+* Background objects scroll past player in a paralax layers
+* Large objects have graffiti pained on them. The graffiti gets progressively darker in alignment with the book.  Commandments are defaced with progressively more corrupt messages
+* Players pass markers indicating the best distance of other players
+* An indicator tells the player how far behind he is from the next best player
 
 ### User Interface
 Game screen:
 * Ammo counts
-* Distance / max distance
+* Current Distance / Max distance
+
 
 #### Screens
 * Title screen

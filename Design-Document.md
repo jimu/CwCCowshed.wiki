@@ -3,6 +3,8 @@
 ## Summary
 You play Mr. Jones, owner of Manor Farm in this side-scroller game.  Mr. Jones has lost the battle of Cowshed and is retreating from Manor Farm all the while being chased by his newly-free animals.  He must jump to avoid obstacles and projectiles coming from the farm animals pursuing him from the left side of the screen.  If he's hit, or trips on an obstacle, he will be slowed and the animals will close the distance to him.  If and when they catch him, it's game over.
 
+The theme is a follow up to the Create with Code Unit 2 Project, **Animal Farm** [[Github](https://github.com/jimu/CwCAnimalFarm)] [[Play here](https://www.jimu.net/CwCAnimalFarm/index.html)]
+
 A follow-up to the game could be the pursuit of Squealer by the dogs after Napoleon seizes control.
 
 Two possible game endings:

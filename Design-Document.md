@@ -87,3 +87,6 @@ Game screen:
 * Game assets will have a 1930 communism ascetic. Reds and gold color scheme
 * Animal farm quotes will appear in-game as graffiti and interstitial screens
 * Fat pig boss
+
+## Mockup Screen
+![mockup](https://github.com/jimu/gh-pages/blob/master/images/af2_mockup.png?raw=true)

@@ -35,8 +35,8 @@ Two possible game endings:
 
 ### Mechanics
 * Tripping closes the distance between running player and animals
-* Dash pickup
-* Ammo pickups
+* Dash powerup
+* Ammo powerup
 * Fire food at birds/animals
 * Background objects scroll past player in a paralax layers
 * Large objects have graffiti pained on them. The graffiti gets progressively darker in alignment with the book.  Commandments are defaced with progressively more corrupt messages
@@ -57,14 +57,14 @@ Game screen:
 * Start game - type screen (single player, multiplayer)
 
 ## Timeline
-2020-07-27 Design document
-2020-07-28 Primitives
-2020-07-29 Game Assets
-2020-07-30 High Scores
-2020-07-31 Custom Assets and Graphics
-2020-08-01 Multiplayer
-2020-08-02 Play testing
-2020-08-03 Release
+2020-07-27 Design document  
+2020-07-28 Primitives  
+2020-07-29 Game Assets  
+2020-07-30 High Scores  
+2020-07-31 Custom Assets and Graphics  
+2020-08-01 Multiplayer  
+2020-08-02 Play testing  
+2020-08-03 Release  
 
 ### Optional Features
 * Multi-player

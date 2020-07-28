@@ -4,4 +4,4 @@ This repository is for my Create With Code Unit 3 project "The Battle of CowShed
 
 Contents:
 
-* Journal
+* [Journal](https://github.com/jimu/CwCCowshed/wiki/Journal)

@@ -20,3 +20,23 @@ This page is my development journal for my *The Battle of Cowshed* game
 * implement jslib library to access javascript LocalStorage from within unity
 * intro: player walk into screen
 * change horizontal movement from Input to fixed speed
+* :  
+     # A collapsible section with markdown
+<details>
+  <summary>CwCCowshed database</summary>
+  
+  #### Create database
+     mysql -uroot -p
+     create database cwc3;
+     use cwc3;
+     CREATE TABLE scores (
+       id int(11) NOT NULL AUTO_INCREMENT,
+       name varchar(24) NOT NULL,
+       score int(11) NOT NULL,
+       tombstone varchar(24) NULL,
+       submission_date datetime DEFAULT current_timestamp(),
+       PRIMARY KEY (id)
+     );
+     INSERT INTO scores VALUES (1,'Boxer',1,'I will work harder!','2020-07-29 00:00:00');
+     GRANT INSERT, SELECT, UPDATE ON cwc3.scores TO 'cwc'@'localhost';
+</details>

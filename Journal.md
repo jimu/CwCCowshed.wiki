@@ -15,3 +15,8 @@ This page is my development journal for my *The Battle of Cowshed* game
 
 # 2020-07-28
 * Study github pages so I can better host the games on pages and have an index
+
+# 2020-07-29
+* implement jslib library to access javascript LocalStorage from within unity
+* intro: player walk into screen
+* change horizontal movement from Input to fixed speed

@@ -41,7 +41,7 @@ This page is my development journal for my *The Battle of Cowshed* game
      GRANT INSERT, SELECT, UPDATE ON cwc3.scores TO 'cwc'@'localhost';
 </details>
 * [Aligning instantiated objects with terrain surface](https://medium.com/thefloatingpoint/ground-hugging-vehicles-in-unity-3d-50115f421005)
-
+* [a](b)
 # 2020-07-30
 * I should either: a) be more disciplined about updating this journal, and then use this information to more accurately describe commits, or b) commit every time I do anything significant. Probably b
 * In the dev freestyle today, the guest used a coroutine to do the intro.  He also used return void.

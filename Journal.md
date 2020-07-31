@@ -48,4 +48,27 @@ This page is my development journal for my *The Battle of Cowshed* game
 * I should either: a) be more disciplined about updating this journal, and then use this information to more accurately describe commits, or b) commit every time I do anything significant. Probably b
 * In the dev freestyle today, the guest used a coroutine to do the intro.  He also used return void.
 ## TODO:
-* fix jumping too low
+- [ ] fix jumping too low
+- [ ] player submit scores
+- [ ] complete list of scores
+- [ ] report player's position in complete list of scores even if it's greater than 10
+- [ ] ok on highscores starts game
+- [ ] report score on GameOver
+- [ ] replace GameOver with HighScore when they get a high score
+- [ ] test and implement using LocalStorage instead of player prefs for player name
+- [ ] increase sparkle rate on feedback button
+- [ ] add "ft" to next player
+- [ ] make player feet white
+- [ ] implement dash
+- [ ] implement shoot
+- [ ] implement pick up food
+- [ ] pool obstacles instead of random invoker
+- [ ] control obstacles and other gameplay using gamestate instead of Time.scaleTime
+- [ ] destroy/deactivate obstacles
+- [ ] try storing Pool implementation in a repo for reuse
+- [ ] sound
+- [ ] dirt fx
+- [ ] avoid impossible obstacles
+- [ ] make 2nd terrain segment
+- [ ] implement gameplay on 2nd terrain progressively harder
+- [ ] procedural billboards with slogans on 2nd terrain segment

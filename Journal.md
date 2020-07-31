@@ -40,3 +40,9 @@ This page is my development journal for my *The Battle of Cowshed* game
      INSERT INTO scores VALUES (1,'Boxer',1,'I will work harder!','2020-07-29 00:00:00');
      GRANT INSERT, SELECT, UPDATE ON cwc3.scores TO 'cwc'@'localhost';
 </details>
+
+# 2020-07-30
+* I should either: a) be more disciplined about updating this journal, and then use this information to more accurately describe commits, or b) commit every time I do anything significant. Probably b
+* In the dev freestyle today, the guest used a coroutine to do the intro.  He also used return void.
+## TODO:
+* fix jumping too low

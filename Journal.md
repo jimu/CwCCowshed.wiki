@@ -52,7 +52,7 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [ ] player submit scores
 - [ ] complete list of scores
 - [ ] report player's position in complete list of scores even if it's greater than 10
-- [ ] ok on highscores starts game
+- [x] ok on highscores starts game
 - [ ] report score on GameOver
 - [ ] replace GameOver with HighScore when they get a high score
 - [ ] test and implement using LocalStorage instead of player prefs for player name

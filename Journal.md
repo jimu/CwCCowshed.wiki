@@ -20,8 +20,7 @@ This page is my development journal for my *The Battle of Cowshed* game
 * implement jslib library to access javascript LocalStorage from within unity
 * intro: player walk into screen
 * change horizontal movement from Input to fixed speed
-* :  
-     # A collapsible section with markdown
+*  
 <details>
   <summary>CwCCowshed database</summary>
   
@@ -48,17 +47,24 @@ This page is my development journal for my *The Battle of Cowshed* game
 * I should either: a) be more disciplined about updating this journal, and then use this information to more accurately describe commits, or b) commit every time I do anything significant. Probably b
 * In the dev freestyle today, the guest used a coroutine to do the intro.  He also used return void.
 ## TODO:
+### A
 - [ ] fix jumping too low
 - [ ] player submit scores
+- [ ] sound
+- [ ] dirt fx
+- [ ] avoid impossible obstacles
+- [ ] make 2nd terrain segment
+- [ ] implement gameplay on 2nd terrain progressively harder
+### B
 - [ ] complete list of scores
 - [ ] report player's position in complete list of scores even if it's greater than 10
 - [x] ok on highscores starts game
-- [ ] report score on GameOver
+- [x] report score on GameOver
 - [ ] replace GameOver with HighScore when they get a high score
 - [ ] test and implement using LocalStorage instead of player prefs for player name
-- [ ] increase sparkle rate on feedback button
-- [ ] add "ft" to next player
-- [ ] make player feet white
+- [x] increase sparkle rate on feedback button
+- [x] add "ft" to next player
+- [x] make player ft white
 - [ ] implement dash
 - [ ] implement shoot
 - [ ] implement pick up food
@@ -66,9 +72,4 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [ ] control obstacles and other gameplay using gamestate instead of Time.scaleTime
 - [ ] destroy/deactivate obstacles
 - [ ] try storing Pool implementation in a repo for reuse
-- [ ] sound
-- [ ] dirt fx
-- [ ] avoid impossible obstacles
-- [ ] make 2nd terrain segment
-- [ ] implement gameplay on 2nd terrain progressively harder
 - [ ] procedural billboards with slogans on 2nd terrain segment

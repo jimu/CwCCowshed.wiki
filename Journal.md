@@ -51,7 +51,7 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [ ] fix jumping too low
 - [ ] player submit scores
 - [ ] sound
-- [ ] dirt fx
+- [x] dirt fx
 - [ ] avoid impossible obstacles
 - [ ] make 2nd terrain segment
 - [ ] implement gameplay on 2nd terrain progressively harder
@@ -78,7 +78,7 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [ ] Bonus 3 - Dash & double score during dash
 - [x] Bonus 4 - Walk intro
 - [ ] Feature 3.4 - Sound effects
-- [ ] Feature 3.4 - Dirt particle effect
+- [x] Feature 3.4 - Dirt particle effect
 - [ ] After dying, submit score. server returns 3 leaderboard rows: you and adjacent players
 - [ ] first obstacle not on player's track
 - [ ] initial obstacle placement too hard
@@ -88,3 +88,13 @@ This page is my development journal for my *The Battle of Cowshed* game
 # 2020-08-01
 * Death/pre/post game scene control
 * Don't destroy on load moved from GM to NetworkManager
+* Particle direction notes
+   - How do i make a narrower spray or find someway to display direction?
+      - duplicate particle for playing
+      - 1 increase lifetime (0.27 -> 2)
+      - reduce gravity modifier: 2.35 ->0
+      - increase duration: 1 -> 10
+      - increase max particles: 22-222
+      - increase simulation speed: 0.65 -> 5
+      - rotation -60, 180, -90
+* dirt fx

@@ -73,3 +73,7 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [ ] destroy/deactivate obstacles
 - [ ] try storing Pool implementation in a repo for reuse
 - [ ] procedural billboards with slogans on 2nd terrain segment
+
+# 2020-08-01
+* Death/pre/post game scene control
+* Don't destroy on load moved from GM to NetworkManager

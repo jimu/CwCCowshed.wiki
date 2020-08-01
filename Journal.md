@@ -77,7 +77,7 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [x] Bonus 2 - double jump & tall obstacles
 - [ ] Bonus 3 - Dash & double score during dash
 - [x] Bonus 4 - Walk intro
-- [ ] Feature 3.4 - Sound effects
+- [x] Feature 3.4 - Sound effects
 - [x] Feature 3.4 - Dirt particle effect
 - [ ] After dying, submit score. server returns 3 leaderboard rows: you and adjacent players
 - [ ] first obstacle not on player's track
@@ -98,3 +98,5 @@ This page is my development journal for my *The Battle of Cowshed* game
       - increase simulation speed: 0.65 -> 5
       - rotation -60, 180, -90
 * dirt fx
+* sound: jump and crash
+* fix on ground check

@@ -79,6 +79,11 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [x] Bonus 4 - Walk intro
 - [ ] Feature 3.4 - Sound effects
 - [ ] Feature 3.4 - Dirt particle effect
+- [ ] After dying, submit score. server returns 3 leaderboard rows: you and adjacent players
+- [ ] first obstacle not on player's track
+- [ ] initial obstacle placement too hard
+- [ ] first obstacles too close to player
+- [ ] high scores button on game over doesn't work
 
 # 2020-08-01
 * Death/pre/post game scene control

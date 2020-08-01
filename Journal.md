@@ -73,6 +73,12 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [ ] destroy/deactivate obstacles
 - [ ] try storing Pool implementation in a repo for reuse
 - [ ] procedural billboards with slogans on 2nd terrain segment
+- [x] Bonus 1 - random obstacles
+- [x] Bonus 2 - double jump & tall obstacles
+- [ ] Bonus 3 - Dash & double score during dash
+- [x] Bonus 4 - Walk intro
+- [ ] Feature 3.4 - Sound effects
+- [ ] Feature 3.4 - Dirt particle effect
 
 # 2020-08-01
 * Death/pre/post game scene control

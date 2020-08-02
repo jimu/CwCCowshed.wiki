@@ -49,28 +49,27 @@ This page is my development journal for my *The Battle of Cowshed* game
 ## TODO:
 ### A
 - [ ] fix jumping too low
-- [ ] player submit scores
-- [ ] sound
+- [x] player submit scores
+- [x] sound
 - [x] dirt fx
 - [ ] avoid impossible obstacles
 - [ ] make 2nd terrain segment
 - [ ] implement gameplay on 2nd terrain progressively harder
 ### B
-- [ ] complete list of scores
-- [ ] report player's position in complete list of scores even if it's greater than 10
+- [x] complete list of scores
+- [x] report player's position in complete list of scores even if it's greater than 10
 - [x] ok on highscores starts game
 - [x] report score on GameOver
-- [ ] replace GameOver with HighScore when they get a high score
+- [x] replace GameOver with HighScore when they get a high score
 - [ ] test and implement using LocalStorage instead of player prefs for player name
 - [x] increase sparkle rate on feedback button
 - [x] add "ft" to next player
 - [x] make player ft white
-- [ ] implement dash
 - [ ] implement shoot
 - [ ] implement pick up food
-- [ ] pool obstacles instead of random invoker
-- [ ] control obstacles and other gameplay using gamestate instead of Time.scaleTime
-- [ ] destroy/deactivate obstacles
+- [x] pool obstacles instead of random invoker
+- [x] control obstacles and other gameplay using gamestate instead of Time.scaleTime
+- [x] destroy/deactivate obstacles
 - [ ] try storing Pool implementation in a repo for reuse
 - [ ] procedural billboards with slogans on 2nd terrain segment
 - [x] Bonus 1 - random obstacles
@@ -79,11 +78,14 @@ This page is my development journal for my *The Battle of Cowshed* game
 - [x] Bonus 4 - Walk intro
 - [x] Feature 3.4 - Sound effects
 - [x] Feature 3.4 - Dirt particle effect
-- [ ] After dying, submit score. server returns 3 leaderboard rows: you and adjacent players
+- [x] After dying, submit score. server returns 3 leaderboard rows: you and adjacent players
 - [ ] first obstacle not on player's track
 - [ ] initial obstacle placement too hard
 - [ ] first obstacles too close to player
-- [ ] high scores button on game over doesn't work
+- [x] high scores button on game over doesn't work
+
+- [ ] should skip high score if this isn't the highest score this session
+- [ ] should report best personal score
 
 # 2020-08-01
 * Death/pre/post game scene control
@@ -110,3 +112,5 @@ This page is my development journal for my *The Battle of Cowshed* game
     - EnterNamePanel.OnSubmitHighScore() - validates name, calsl NetworkManager.instance.SubmitScore(...), gm.SavePlayerName(), gm.OnHighScoresButton()
     - NetworkManager.Post(url) - executes a coroutine to submit the score via GET
 * Save high score php works
+* High score highlighting current player fixed
+* Duplicate reported by highscore fixed

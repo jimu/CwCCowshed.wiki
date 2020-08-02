@@ -100,3 +100,13 @@ This page is my development journal for my *The Battle of Cowshed* game
 * dirt fx
 * sound: jump and crash
 * fix on ground check
+
+#2020-08-02
+* Implementing the submit new high score panel  
+  I'm reusing the panel code from AF, however I never refactored the code and it's too hacky. Components are are GameManager, the UIPanel, and Network Manager. It's a mess and I'm paying for it now.
+    - GameManager.GameOver() - sets game state to SubmitHighScore
+    - SetGameState(SubmitHighScore) - activates EnterNamePanel
+    - EnterNamePanel.SubmitButton - Calls EnterNamePanel.OnSubmitHighScore()
+    - EnterNamePanel.OnSubmitHighScore() - validates name, calsl NetworkManager.instance.SubmitScore(...), gm.SavePlayerName(), gm.OnHighScoresButton()
+    - NetworkManager.Post(url) - executes a coroutine to submit the score via GET
+* Save high score php works
